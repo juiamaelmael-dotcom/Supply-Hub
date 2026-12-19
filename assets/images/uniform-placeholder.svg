@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#eef1f5"/>
+  <g transform="translate(150,105)" fill="#8ea0bd">
+    <path d="M-30 -55 L-55 -35 L-42 -18 L-28 -28 L-28 55 L28 55 L28 -28 L42 -18 L55 -35 L30 -55 C25 -45 -25 -45 -30 -55 Z"/>
+    <circle cx="0" cy="-58" r="9" fill="#c7d2e0"/>
+  </g>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Uniform Image</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#eef1f5"/>
+  <rect x="90" y="40" width="120" height="120" rx="4" fill="#c7d2e0"/>
+  <path d="M90 40 h120 v120 h-120 a10 10 0 0 1 -10 -10 v-100 a10 10 0 0 1 10 -10 z" fill="#1e4d8b" opacity="0.15"/>
+  <rect x="105" y="60" width="90" height="8" fill="#8ea0bd"/>
+  <rect x="105" y="78" width="70" height="8" fill="#8ea0bd"/>
+  <rect x="105" y="96" width="80" height="8" fill="#8ea0bd"/>
+  <text x="150" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">Book Cover Image</text>
+</svg>
